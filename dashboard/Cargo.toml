@@ -3,7 +3,8 @@ name = "factory-dash"
 version = "0.1.0"
 edition = "2024"
 description = "Live dashboard for embedded-factory runs: tails runs/*/events.jsonl and streams pipeline state to a browser"
-license = "MIT"
+license-file = "../LICENSE"
+publish = false
 
 [[bin]]
 name = "factory-dash"
