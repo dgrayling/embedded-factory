@@ -161,3 +161,9 @@ both test suites validate `tests/fixtures/events/demo_run.jsonl`.
 - Don't run two Renode simulations at once: renode-test uses a fixed port.
 - renode-test 1.17 writes `robot_output.xml`, `logs/` and `snapshots/` into its working
   directory, so `simulate()` runs it from `build/robot/`.
+
+## License
+
+Copyright © 2026 Daniel Grayling. All rights reserved. This is proprietary software: see [LICENSE](LICENSE). It is provided as is, without warranty, and the author accepts no liability for its use.
+
+Generated firmware is AI-produced and uncertified. Don't use it in safety-critical systems without your own independent review and testing.

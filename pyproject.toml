@@ -1,4 +1,5 @@
 [project]
+license = { file = "LICENSE" }
 name = "embedded-factory"
 version = "0.1.0"
 description = "Multi-persona LLM factory that produces Zephyr firmware verified in Renode"
