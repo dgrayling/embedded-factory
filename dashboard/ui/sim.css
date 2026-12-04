@@ -1,5 +1,5 @@
 /* Sim view: 3D replay of recorded Renode runs. Builds on style.css tokens. */
-#sim { display: grid; gap: 16px; max-width: 1240px; }
+#sim { display: grid; gap: 16px; }
 
 .run-item .r2 .rec { color: var(--accent); }
 .run-item.waiting .t { color: var(--ink-2); }
