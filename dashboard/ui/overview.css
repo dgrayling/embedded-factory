@@ -8,7 +8,7 @@ a { color: inherit; }
 .link { text-decoration: none; }
 .link:hover { color: var(--ink); text-decoration: underline; }
 
-.ov { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 22px max(16px, 2.2vw) 48px; max-width: 1400px; width: 100%; margin: 0 auto; }
+.ov { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 22px max(16px, 2.2vw) 48px; width: 100%; }
 .section-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 10px; }
 
 /* Hero */
