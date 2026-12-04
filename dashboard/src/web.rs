@@ -28,13 +28,14 @@ pub struct AppState {
     pub stall_after: Duration,
 }
 
-const OVERVIEW: &str = include_str!("../ui/overview.html");
+// The HTML pages are the ui/ files with the build-info log added (see build.rs).
+const OVERVIEW: &str = include_str!(concat!(env!("OUT_DIR"), "/overview.html"));
 const OVERVIEW_JS: &str = include_str!("../ui/overview.js");
 const OVERVIEW_CSS: &str = include_str!("../ui/overview.css");
-const INDEX: &str = include_str!("../ui/index.html");
+const INDEX: &str = include_str!(concat!(env!("OUT_DIR"), "/index.html"));
 const APP_JS: &str = include_str!("../ui/app.js");
 const STYLE: &str = include_str!("../ui/style.css");
-const SIM: &str = include_str!("../ui/sim.html");
+const SIM: &str = include_str!(concat!(env!("OUT_DIR"), "/sim.html"));
 const SIM_JS: &str = include_str!("../ui/sim.js");
 const SIM_CSS: &str = include_str!("../ui/sim.css");
 // three.js r169 (MIT, see ui/vendor/THREE-LICENSE), vendored so the binary needs no network.
